@@ -1,0 +1,6 @@
+@Lab12.IDNDev.Api_HostAddress = http://localhost:5269
+
+GET {{Lab12.IDNDev.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
